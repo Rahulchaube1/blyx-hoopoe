@@ -6,6 +6,9 @@ Plan a thumbnail and check the decoded pixel buffer against a byte budget. This 
 
 Encoded file size gives a poor estimate of decoded thumbnail memory. Account for output dimensions and scanline padding before allocating. [Pillow, aspect-preserving containment](https://pillow.readthedocs.io/en/stable/reference/ImageOps.html#PIL.ImageOps.contain)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-hoopoe](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-hoopoe.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-hoopoe)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-hoopoe** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-hoopoe-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/hoopoe#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-hoopoe-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-hoopoe-starter-0.1.0.zip)
