@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(hoopoe_batch_header());
+    println!(hoopoe_batch_record("400.0\t200.0\t100.0\t100.0\t3.0\t4.0\t14000.0"));
+    println!(hoopoe_batch_record("3.0\t2.0\t10.0\t10.0\t3.0\t4.0\t24.0"));
+}
