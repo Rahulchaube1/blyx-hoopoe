@@ -19,4 +19,12 @@ fn main() {
     if args_len(hoopoe_bind_columns("trace_id")) != 0 { process_exit(4); }
     if at(hoopoe_bound_record(binding, "too short"), 0) != -1.0 { process_exit(5); }
     if at(hoopoe_bound_record(args_new(), ""), 0) != -1.0 { process_exit(6); }
+
+    let exported = hoopoe_bind_columns("﻿width\theight\tbox_w\tbox_h\tchannels\talign\tmemory");
+    let clean = hoopoe_bind_columns("width\theight\tbox_w\tbox_h\tchannels\talign\tmemory");
+    if args_len(exported) == 0 || args_join(exported, "|") != args_join(clean, "|") { process_exit(41); }
+    let marked_row = hoopoe_bound_record(exported, "400.0\t200.0\t100.0\t100.0\t3.0\t4.0\t14000.0");
+    if len(marked_row) == 0 || at(marked_row, 0) != 0.0 { process_exit(42); }
+    if args_len(hoopoe_bind_columns("width\t﻿height\tbox_w\tbox_h\tchannels\talign\tmemory")) != 0 { process_exit(43); }
+    if args_len(hoopoe_bind_columns("﻿﻿width\theight\tbox_w\tbox_h\tchannels\talign\tmemory")) != 0 { process_exit(44); }
 }
